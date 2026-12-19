@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exemple de site pour un formateur : une page par formation, programme, public, dates, inscription et téléphone. Démonstration EVLE-Création.">
+  <title>Formations Loire à Nevers — exemple de site formateur | EVLE-Création</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau-demo">
+    Exemple de site formateur réalisé par EVLE-Création.
+    Ce n’est pas le site d’un client réel.
+    <a href="https://evle-dev.fr/">Retour au site EVLE-Création</a>
+  </p>
+
+  <header class="entete">
+    <div class="entete__inner">
+      <a class="marque" href="./index.html">
+        <span class="marque__nom">Formations Loire</span>
+        <span class="marque__metier">Formateur · Nevers</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="./index.html" aria-current="page">Formations</a>
+        <a href="#inscription">S’inscrire</a>
+      </nav>
+      <a class="btn-appel" href="tel:+33746196409">
+        Appeler le 07 46 19 64 09
+      </a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-principal">
+      <p class="hero__surtitre">Formateur</p>
+      <h1 id="titre-principal">Formations à Nevers, pour s’inscrire ou demander un renseignement</h1>
+      <p class="hero__texte">
+        Le visiteur choisit une formation, lit le programme, le public et les dates,
+        puis s’inscrit, demande un devis ou appelle.
+      </p>
+      <dl class="hero__infos">
+        <div>
+          <dt>Métier</dt>
+          <dd>Formateur</dd>
+        </div>
+        <div>
+          <dt>Ville</dt>
+          <dd>Nevers</dd>
+        </div>
+        <div>
+          <dt>Parcours</dt>
+          <dd>Une page par formation</dd>
+        </div>
+      </dl>
+      <div class="hero__actions">
+        <a class="btn-appel btn-appel--large" href="tel:+33746196409">Appeler maintenant</a>
+        <a class="btn-secondaire" href="#formations">Voir les formations</a>
+      </div>
+    </section>
+
+    <section class="section" id="activite" aria-labelledby="titre-activite">
+      <h2 id="titre-activite">Le formateur</h2>
+      <p class="section__intro">
+        Formations Loire présente des sessions à Nevers.
+        Aucune adresse de rue n’est publiée sur cet exemple.
+        Pour un renseignement, le visiteur ouvre la page de la formation, s’inscrit, demande un devis ou appelle.
+      </p>
+    </section>
+
+    <section class="section section--fond" id="formations" aria-labelledby="titre-formations">
+      <h2 id="titre-formations">Les formations</h2>
+      <p class="section__intro">Chaque formation a sa propre page, avec le programme, le public et les dates.</p>
+      <ul class="cartes">
+        <li class="carte">
+          <p class="carte__meta">Session d’exemple</p>
+          <h3>Outils numériques au travail</h3>
+          <p>Public : salariés et indépendants. Dates : 12 et 13 mars 2027, à Nevers.</p>
+          <a class="carte__lien" href="./formation-outils-numeriques.html">Voir le programme, le public et les dates</a>
+        </li>
+        <li class="carte">
+          <p class="carte__meta">Session d’exemple</p>
+          <h3>Prise de parole en réunion</h3>
+          <p>Public : personnes qui animent ou participent à des réunions. Date : 9 avril 2027, à Nevers.</p>
+          <a class="carte__lien" href="./formation-prise-de-parole.html">Voir le programme, le public et les dates</a>
+        </li>
+        <li class="carte">
+          <p class="carte__meta">Session d’exemple</p>
+          <h3>Organisation d’une TPE</h3>
+          <p>Public : dirigeants et salariés de TPE. Date : 21 mai 2027, à Nevers.</p>
+          <a class="carte__lien" href="./formation-organisation-tpe.html">Voir le programme, le public et les dates</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="hors-devis" aria-labelledby="titre-hors-devis">
+      <h2 id="titre-hors-devis">Hors devis / non inclus</h2>
+      <p>
+        Espace apprenant, paiement en ligne et replay : hors devis / non inclus sur cet exemple.
+        Ces éléments se chiffrent seulement après vérification du besoin.
+      </p>
+    </section>
+
+    <section class="section section--fond" id="inscription" aria-labelledby="titre-inscription">
+      <h2 id="titre-inscription">Inscription ou demande de devis</h2>
+      <p class="section__intro">
+        Choisissez une formation, puis envoyez une inscription ou une demande de devis.
+        Vous pouvez aussi appeler le
+        <a href="tel:+33746196409">07 46 19 64 09</a>.
+      </p>
+
+      <form class="formulaire" id="formulaire-inscription" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required>
+          <p class="erreur" id="erreur-nom" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
+          <p class="erreur" id="erreur-telephone" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="erreur" id="erreur-email" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="formation">Formation</label>
+          <select id="formation" name="formation" required>
+            <option value="">Choisir une formation</option>
+            <option>Outils numériques au travail</option>
+            <option>Prise de parole en réunion</option>
+            <option>Organisation d’une TPE</option>
+          </select>
+          <p class="erreur" id="erreur-formation" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="demande">Type de demande</label>
+          <select id="demande" name="demande" required>
+            <option value="">Choisir</option>
+            <option>Inscription</option>
+            <option>Demande de devis</option>
+            <option>Renseignement</option>
+          </select>
+          <p class="erreur" id="erreur-demande" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="erreur" id="erreur-message" hidden></p>
+        </div>
+        <button class="btn-appel btn-appel--large" type="submit">Envoyer l’inscription ou la demande</button>
+        <p class="formulaire__note">
+          Sur cet exemple, la demande part vers EVLE-Création, pour montrer le fonctionnement du formulaire.
+        </p>
+        <p class="succes" id="message-succes" hidden>
+          Votre demande a été envoyée. Vous pouvez aussi appeler le 07 46 19 64 09.
+        </p>
+        <p class="erreur" id="message-envoi" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><strong>EVLE-Création</strong> — plateforme de formation à partir de 1 290 €</p>
+    <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
+    <p>E-mail : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p><a href="https://evle-dev.fr/">https://evle-dev.fr</a></p>
+    <p class="pied__mention">Exemple de démonstration. Aucun avis, aucun nombre d’inscrits et aucun résultat client n’est affiché.</p>
+    <p class="pied__mention">Espace apprenant, paiement en ligne et replay : hors devis / non inclus.</p>
+  </footer>
+
+  <a class="appel-fixe" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
+
+  <script src="./script.js"></script>
+</body>
+</html>
