@@ -1,100 +1,67 @@
 ﻿<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <title>Plateforme de formation - Sophie Bluel</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Plateforme de formation : programme, public, dates, places et inscription." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Work+Sans&display=swap" rel="stylesheet" />
-  <script src="https://kit.fontawesome.com/8e777c8c01.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="./assets/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophie Bluel - Trouver sa formation</title>
+  <meta name="description" content="Plateforme de formation avec orientation, programme, inscription et téléphone.">
+  <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./animations/appel.css">
 </head>
 <body>
-  <header>
-    <h1>Sophie Bluel <span>Formatrice</span></h1>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Sophie Bluel</a>
     <nav>
-      <ul>
-        <a href="./index.html"><li>formations</li></a>
-        <a href="./inscription.html"><li>inscription</li></a>
-        <a href="#contact"><li>contact</li></a>
-        <a href="tel:+33746196409"><li>07 46 19 64 09</li></a>
-        <a class="login" href="./page_connexion.html"><li>login</li></a>
-        <li><img src="./assets/icons/instagram.png" alt="Instagram" /></li>
-      </ul>
+      <a href="#innovation">Orientation</a>
+      <a href="#formations">Formations</a>
+      <a href="./inscription.html">Inscription</a>
+      <a href="./page_connexion.html">Connexion</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
     </nav>
   </header>
   <main>
-    <section id="introduction">
-      <figure>
-        <img src="./assets/images/sophie-bluel.png" alt="Portrait de Sophie Bluel, formatrice" />
-      </figure>
-      <article>
-        <h2>Plateforme de formation</h2>
-        <p>Le visiteur choisit une formation, lit le programme, le public et les dates, puis s’inscrit ou appelle.</p>
-        <p>Chaque formation a sa page. L’inscription et le téléphone restent visibles sur ordinateur, tablette et smartphone.</p>
-        <p>Espace apprenant, paiement en ligne et replay : sur devis, non inclus dans la plateforme de base.</p>
-        <p><a href="tel:+33746196409">07 46 19 64 09</a> · <a href="./inscription.html">S’inscrire</a></p>
-      </article>
-    </section>
-
-    <section id="portfolio">
-      <h2>Mes formations</h2>
-      <div class="formations-liste">
-        <article class="formation-carte">
-          <img src="./assets/images/abajour-tahina.png" alt="Formation Objets" />
-          <h3>Formation Objets</h3>
-          <p>Public : personnes qui veulent présenter un objet ou un produit.</p>
-          <p>Modalité : en présentiel ou à distance, selon la session.</p>
-          <p>Dates : sur demande. Places : sur demande.</p>
-          <p><a href="./formation-objets.html">Voir le programme</a></p>
-        </article>
-        <article class="formation-carte">
-          <img src="./assets/images/appartement-paris-v.png" alt="Formation Appartements" />
-          <h3>Formation Appartements</h3>
-          <p>Public : personnes qui veulent présenter un appartement ou un local.</p>
-          <p>Modalité : en présentiel ou à distance, selon la session.</p>
-          <p>Dates : sur demande. Places : sur demande.</p>
-          <p><a href="./formation-appartements.html">Voir le programme</a></p>
-        </article>
-        <article class="formation-carte">
-          <img src="./assets/images/restaurant-sushisen-londres.png" alt="Formation Hotels et restaurants" />
-          <h3>Formation Hotels et restaurants</h3>
-          <p>Public : personnes qui veulent présenter un hôtel ou un restaurant.</p>
-          <p>Modalité : en présentiel ou à distance, selon la session.</p>
-          <p>Dates : sur demande. Places : sur demande.</p>
-          <p><a href="./formation-hotels.html">Voir le programme</a></p>
-        </article>
+    <section class="hero">
+      <div>
+        <p class="kicker">Formateur</p>
+        <h1>Trouver la formation. Puis s’inscrire ou appeler.</h1>
+        <p>Le visiteur répond à deux questions. Le site lui montre la formation adaptée.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="./assets/images/sophie-bluel.png" alt="Portrait de Sophie Bluel, formatrice">
       </div>
     </section>
 
-    <section id="contact">
-      <h2>Inscription</h2>
-      <p>Appelez le <a href="tel:+33746196409">07 46 19 64 09</a> ou envoyez votre demande d’inscription.</p>
-      <form action="mailto:williams@evle-dev.fr" method="post" enctype="text/plain">
-        <label for="name">Nom</label>
-        <input type="text" name="name" id="name" required />
-        <label for="email">Email</label>
-        <input type="email" name="email" id="email" required />
-        <label for="formation">Formation</label>
-        <input type="text" name="formation" id="formation" required />
-        <label for="message">Message</label>
-        <textarea name="message" id="message" cols="30" rows="10" required></textarea>
-        <input type="submit" value="S’inscrire" class="button_connexion" />
-      </form>
+    <section class="innovation" id="innovation">
+      <p class="kicker">Innovation avant le cahier des charges</p>
+      <h2>Deux questions avant le programme.</h2>
+      <p>Un cahier des charges demande souvent une liste de formations. Ici, le visiteur dit d’abord ce qu’il veut présenter, et s’il préfère le présentiel ou la distance.</p>
+      <div class="choix">
+        <button type="button" data-public="objet">Un objet ou un produit</button>
+        <button type="button" data-public="lieu">Un appartement ou un local</button>
+        <button type="button" data-public="accueil">Un hôtel ou un restaurant</button>
+      </div>
+      <div class="choix">
+        <button type="button" data-format="en présentiel">Présentiel</button>
+        <button type="button" data-format="à distance">À distance</button>
+      </div>
+      <p class="resultat" id="finder-resultat">Répondez aux deux questions pour voir la formation conseillée.</p>
+      <p><a class="btn btn-plein" id="finder-lien" href="./formation-objets.html" hidden>Voir le programme</a></p>
+    </section>
+
+    <section class="bloc" id="formations">
+      <h2>Les formations</h2>
+      <div class="grille">
+        <article class="carte formation-carte"><img src="./assets/images/abajour-tahina.png" alt="Formation Objets"><div><h3>Formation Objets</h3><p>Dates et places : sur demande.</p><p><a href="./formation-objets.html">Voir le programme</a></p></div></article>
+        <article class="carte formation-carte"><img src="./assets/images/appartement-paris-v.png" alt="Formation Appartements"><div><h3>Formation Appartements</h3><p>Dates et places : sur demande.</p><p><a href="./formation-appartements.html">Voir le programme</a></p></div></article>
+        <article class="carte formation-carte"><img src="./assets/images/restaurant-sushisen-londres.png" alt="Formation hôtels"><div><h3>Formation Hotels et restaurants</h3><p>Dates et places : sur demande.</p><p><a href="./formation-hotels.html">Voir le programme</a></p></div></article>
+      </div>
+      <p>Espace apprenant, paiement en ligne et replay : sur devis, non inclus dans la plateforme de base.</p>
     </section>
   </main>
-  <footer>
-    <nav>
-      <ul>
-        <li><a href="./espace.html">Espace apprenant : sur devis</a></li>
-        <li>Mentions Légales</li>
-      </ul>
-    </nav>
+  <footer class="site-footer">
+    <p><a href="./espace.html">Espace apprenant : sur devis</a> · <a href="tel:+33746196409">07 46 19 64 09</a></p>
   </footer>
+  <script src="./script.js"></script>
   <script src="./animations/appel.js"></script>
 </body>
 </html>
-

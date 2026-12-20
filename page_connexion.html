@@ -1,52 +1,35 @@
 ﻿<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Work+Sans&display=swap" rel="stylesheet" />
-    <meta name="description" content="Connexion formateur" />
-    <link rel="stylesheet" href="./assets/style.css" />
-    <title>Connexion formateur</title>
-    <link rel="stylesheet" href="./animations/appel.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion formateur</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./animations/appel.css">
 </head>
-  <body>
-    <header>
-      <a href="./index.html"><h1>Sophie Bluel <span>Formatrice</span></h1></a>
-      <nav>
-        <ul>
-          <a href="./index.html"><li>formations</li></a>
-          <a href="./inscription.html"><li>inscription</li></a>
-          <a href="./index.html#contact"><li>contact</li></a>
-          <a href="tel:+33746196409"><li>07 46 19 64 09</li></a>
-          <li>login</li>
-          <li><img src="./assets/icons/instagram.png" alt="Instagram" /></li>
-        </ul>
-      </nav>
-    </header>
-    <section class="connexion">
-      <h2>Connexion formateur</h2>
+<body>
+  <header class="site-header">
+    <a class="marque" href="./index.html">Sophie Bluel</a>
+    <nav>
+      <a href="./index.html">Formations</a>
+      <a href="./inscription.html">Inscription</a>
+      <a class="tel-lien" href="tel:+33746196409">07 46 19 64 09</a>
+    </nav>
+  </header>
+  <main>
+    <section class="bloc connexion">
+      <h1>Connexion formateur</h1>
       <p>Cette page sert au formateur. Le mot de passe est remis à la livraison. Il n’est pas écrit ici.</p>
-      <form name="loginform">
-        <label>E-mail</label>
-        <input id="signin-email" type="email" name="email" class="form" />
-        <label>Mot de passe</label>
-        <input id="signin-password" type="password" name="password" class="form" />
+      <form class="formulaire" name="loginform">
+        <label>E-mail <input id="signin-email" type="email" name="email"></label>
+        <label>Mot de passe <input id="signin-password" type="password" name="password"></label>
         <p id="login-error" hidden></p>
-        <input id="login-submit" type="submit" value="Se connecter" class="button_connexion" />
+        <button class="btn btn-plein" id="login-submit" type="submit">Se connecter</button>
       </form>
     </section>
-    <footer>
-      <nav>
-        <ul>
-          <li>Mentions Légales</li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="./login.js"></script>
-    <script src="./animations/appel.js"></script>
+  </main>
+  <footer class="site-footer"><p>Connexion ouverte à la livraison.</p></footer>
+  <script src="./login.js"></script>
+  <script src="./animations/appel.js"></script>
 </body>
 </html>
-
