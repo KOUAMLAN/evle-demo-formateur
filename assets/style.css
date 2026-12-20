@@ -142,6 +142,9 @@ body {
 header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
   margin: 50px 0;
 }
 header a {
@@ -175,6 +178,7 @@ h2 {
 nav ul {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   list-style-type: none;
 }
 nav li {
@@ -678,4 +682,38 @@ fleche haut bas gauche droite = <i class="fa-regular fa-arrows-up-down-left-righ
 
 header nav a[href^="tel:"] li {
   white-space: nowrap;
+}
+
+.formations-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.formation-carte {
+  width: calc(33.33% - 16px);
+  background: #fff;
+}
+
+.formation-carte img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.formation-carte h3,
+.formation-carte p {
+  margin: 10px 0;
+}
+
+.connexion p {
+  max-width: 420px;
+  margin: 0 auto 20px;
+}
+
+@media (max-width: 800px) {
+  .formation-carte {
+    width: 100%;
+  }
 }
